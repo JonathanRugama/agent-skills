@@ -19,7 +19,7 @@ docs/         → Setup guides for different tools
 **Plan:** planning-and-task-breakdown
 **Build:** incremental-implementation, context-engineering, frontend-ui-engineering, api-and-interface-design
 **Verify:** test-driven-development, browser-testing-with-devtools, debugging-and-error-recovery
-**Review:** code-review-and-quality, code-simplification, security-and-hardening, performance-optimization
+**Review:** code-review-and-quality, code-simplification, security-and-hardening, performance-optimization, etl-code-review
 **Ship:** git-workflow-and-versioning, ci-cd-and-automation, deprecation-and-migration, documentation-and-adrs, shipping-and-launch
 
 ## Conventions
